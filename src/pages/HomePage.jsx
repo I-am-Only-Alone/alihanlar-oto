@@ -289,7 +289,7 @@ export default function HomePage() {
               size={{ initial: "6", md: "9" }}
               className="font-bold text-white text-center leading-tight"
             >
-              Antalya'nın En Güvenilir
+              Antalya 7/24 Oto Çekici
               <Text
                 as="span"
                 className="block text-yellow-400"
