@@ -198,39 +198,25 @@ export default function HomePage() {
             md: scrolled ? "3" : "5",
           }}
         >
-          <Flex align="center" justify="between">
-            <Flex align="center" gap={{ initial: "2", md: "3" }}>
-              <img
-                src="/logo.png"
-                alt="ALİHANLAR Oto Kurtarıcı"
-                className="w-22 h-12 object-cover rounded-md  "
-              />
-              <Box>
-                <Text
-                  as="div"
-                  size={{ initial: "5", md: scrolled ? "6" : "7" }}
-                  weight="bold"
-                  className="font-bold text-white transition-all block"
-                >
-                  ALİHANLAR
-                </Text>
-                <Text size="1" className="text-yellow-400 font-medium">
-                  Oto Kurtarıcı
-                </Text>
-              </Box>
-            </Flex>
-            <Button
-              color="amber"
-              radius="full"
-              onClick={handleCall}
-              size={{ initial: "2", md: "3" }}
-              className="cursor-pointer"
-              aria-label="Hemen Ara"
-            >
-              <Phone className="w-4 h-4 sm:hidden" />
-              <span className="hidden sm:inline">Hemen Ara</span>
-            </Button>
-          </Flex>
+          <Flex align="center" gap="3">
+  <a
+    href="/ru/"
+    className="text-white text-sm font-semibold border border-white/40 rounded-full px-3 py-1 hover:bg-white/10"
+  >
+    RU
+  </a>
+  <Button
+    color="amber"
+    radius="full"
+    onClick={handleCall}
+    size={{ initial: "2", md: "3" }}
+    className="cursor-pointer"
+    aria-label="Hemen Ara"
+  >
+    <Phone className="w-4 h-4 sm:hidden" />
+    <span className="hidden sm:inline">Hemen Ara</span>
+  </Button>
+</Flex>
         </Container>
       </header>
 
