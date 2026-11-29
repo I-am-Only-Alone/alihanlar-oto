@@ -1,3 +1,5 @@
+import React from "react";
+
 // Плавающая кнопка WhatsApp. Положи файл в src/ (или src/components/).
 const PHONE = "905348441209"; // без плюса и пробелов
 const MESSAGE = "Merhaba, yolda kaldım ve çekici hizmetine ihtiyacım var. Konumum:";
